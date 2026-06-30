@@ -121,6 +121,13 @@ python3 scripts/validate_calibration.py \
 
 > **注意**: 像素误差随距离变化（0.7m 处 1cm=22px，1.5m 处 1cm=10px），3D 物理误差才是标定精度的真实指标。
 
+## 标定效果
+
+![标定验证](verify_overlay.jpg)
+
+> 绿框 = 相机检测到的棋盘格角点 | 蓝圈 = LiDAR 棋盘格中心投影到图像
+> 蓝圈在绿框内 = 标定正确。验证数据来自训练组外的独立实验组。
+
 ## 标定方法
 
 **法向量对齐 + scipy LM 联合优化**: 相机 solvePnP 和 LiDAR RANSAC 各自独立检测棋盘格平面，scipy least_squares 同时优化旋转（四元数流形）和平移，Huber Loss 自动降权离群值，内点数加权提升好数据贡献。

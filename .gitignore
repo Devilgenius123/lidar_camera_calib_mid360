@@ -8,5 +8,6 @@ calib_test/
 *.pcd
 *.bmp
 
-verify_overlay.jpg
+# 保留标定验证图
+# verify_overlay.jpg
 .DS_Store
