@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+
+calib_imgs/
+calib_data/
+calib_test/
+*.pcd
+*.bmp
+
+verify_overlay.jpg
+.DS_Store
